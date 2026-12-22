@@ -33,7 +33,7 @@ git config --global user.name anon
 git config --global user.email anon.anonsen@pm.me
 ```
 #### Node.js
-Download and install node js installer https://nodejs.org/en/download
+Download and install Node.js 26 LTS (the version CI uses): https://nodejs.org/en/download
 
 #### Install Visual Studio code
 https://code.visualstudio.com/download
